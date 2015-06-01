@@ -19,5 +19,5 @@
 + Елена Цыкунова (python, начальный Java), 3 курс ПМ-ПУ muslifhe@gmail.com
 + Москварцев Семён Васильевич (Java, основы python) 2 курс матмеха mchellbill@hotmail.com
 
-### Писали неопределеннр
+### Писали неопределенно
 + Артем Лобанов resaglow@gmail.com
