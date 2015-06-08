@@ -25,7 +25,7 @@
 + (придет) Кузьмина Елизавета (C, F#) 2 курс мат-мех kuzminaeliz@gmail.com
 + (придет) Лысюк Марина (С++, С#) 3 курс мат-мех lysyuk.m.o@gmail.com @MarinaLysyuk
 + Харин Максим (С++), 2 курс мат-мех gargutzv@yandex.com
-+ Крошенинников Артем, заканчивает 4 курс ПМ-ПУ feeblehamster@gmail.com
++ (придет)Крошенинников Артем, заканчивает 4 курс ПМ-ПУ feeblehamster@gmail.com
 + (придет) Марьина Анна, (С++, C, F#) 2 кСПбГУ, anyutamaryina@yandex.ru
 
 ### Не написали или не определились
