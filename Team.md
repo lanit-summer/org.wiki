@@ -21,7 +21,7 @@
 + ~~Дмитрий Чамов (немного C#), 4 курс матмеха, chamovdmitrij@mail.ru~~
 + (не пришла) Туренко Анастасия (С++, базовая Java, Javascript), 2 курс ПМ-ПУ aaturenko@gmail.com @turenkoaa
 + (не пришел) Лучко Сергей  (Python, Django, Javascript), 3 курс ПМ-ПУ luga2012@yandex.ru
-+ Соколова Полина (C, F# Python, Django, Javascript), 2 курс sokolova.polina@mail.ru
++ Соколова Полина (C, F#) 2 курс sokolova.polina@mail.ru
 + Коновалова Ирина (С#, C), 2 курс мат-мех irina7l3@mail.ru
 + Алексеев Алексей  (Pascal, C, F#, PHP, HTML, CSS, MySQL.), 2 курс мат-мех alexey_alexeev@bk.ru
 + Кузьмина Елизавета (C, F#) 2 курс мат-мех kuzminaeliz@gmail.com
