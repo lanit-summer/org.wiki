@@ -24,7 +24,7 @@
 + (не пришел) Лучко Сергей  (Python, Django, Javascript), 3 курс ПМ-ПУ luga2012@yandex.ru
 + Соколова Полина (C, F#) 2 курс sokolova.polina@mail.ru
 + Коновалова Ирина (С#, C), 2 курс мат-мех irina7l3@mail.ru
-+ Алексеев Алексей  (Pascal, C, F#, PHP, HTML, CSS, MySQL.), 2 курс мат-мех alexey_alexeev@bk.ru
++ Алексеев Алексей  (Pascal, C, F#, PHP, HTML, CSS, MySQL.), 2 курс мат-мех alexey_alexeev@bk.ru @Lexalexeev
 + Кузьмина Елизавета (C, F#) 2 курс мат-мех kuzminaeliz@gmail.com
 + Лысюк Марина (С++, С#) 3 курс мат-мех lysyuk.m.o@gmail.com @MarinaLysyuk
 + (не пришел) Харин Максим (С++), 2 курс мат-мех gargutzv@yandex.com
