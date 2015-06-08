@@ -34,7 +34,7 @@
 + Фёдоров Михаил Александрович (C/C++, Python, R, MATLAB, Git, LaTeX) 3 курс Радиофизика fm17g@list.ru
 + Оля CSS, HTML и JavaScript olya2895@mail.ru
 + Чусовитин Денис Javascript chusovitin.den@gmail.com
-+ Смолянов Игорь 6 курс НИЯУ МИФИ smolyan_91@mail.ru
++ (дистанционно) Смолянов Игорь 6 курс НИЯУ МИФИ smolyan_91@mail.ru
 
 ### Писали неопределенно
 + Артем Лобанов resaglow@gmail.com — ответил ему на вопросы, позвал на сбор
