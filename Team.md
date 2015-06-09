@@ -30,7 +30,7 @@
 + (не пришел) Харин Максим (С++), 2 курс мат-мех gargutzv@yandex.com
 + Крошенинников Артем, заканчивает 4 курс ПМ-ПУ feeblehamster@gmail.com
 + Марьина Анна, (С++, C, F#) 2 кСПбГУ, anyutamaryina@yandex.ru @anna-marina
-+ Вельямидов Виталик 
++ Вельямидов Виталик (С++, Python), заканчивает 4 курс ПМ-ПУ vitaly.velyamidov@gmail.com @vit-vel
 
 ### Не написали или не определились
 + Елена Цыкунова (python, начальный Java), 3 курс ПМ-ПУ muslifhe@gmail.com @morcae
