@@ -15,7 +15,7 @@
 + (придет) Валл Михаил Андреевич (Java, Python, HTML/CSS, JS (jQuery), F#, GIT) mikhwall@gmail.com @Mikelle
 + Боровиков Никита (C, F#, Java) 2 курс мат-меха borovikow.nikita@gmail.com
 + Чудова Марина 
-+ Слесарев Илья
++ Слесарев Илья @SlesarevIlya
 + (дистанционно) Смолянов Игорь 6 курс НИЯУ МИФИ smolyan_91@mail.ru @Smolyan91
 
 ### STEM
