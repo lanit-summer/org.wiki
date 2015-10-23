@@ -12,17 +12,13 @@
 + Хаустова Вера
 + Екатерина Казачкова
 
-#### Новые участники
-+ Туренко Анастасия(С++, базовая Java, Javascript), 2 курс ПМ-ПУ aaturenko@gmail.com @turenkoaa
-+ Александр Игнатюк
-
 ### STEM
 + Соколова Полина (C, F#) 2 курс sokolova.polina@mail.ru
 + Алексеев Алексей  (Pascal, C, F#, PHP, HTML, CSS, MySQL.), 2 курс мат-мех alexey_alexeev@bk.ru @Lexalexeev
 + Кузьмина Елизавета (C, F#) 2 курс мат-мех kuzminaeliz@gmail.com
-+ (Остается?)Крошенинников Артем, заканчивает 4 курс ПМ-ПУ feeblehamster@gmail.com
++ (В этом семестре не участвует)Крошенинников Артем, заканчивает 4 курс ПМ-ПУ feeblehamster@gmail.com
 + Марьина Анна, (С++, C, F#) 2 кСПбГУ, anyutamaryina@yandex.ru @anna-marina
-+ (Остается?)Вельямидов Виталик (С++, Python), заканчивает 4 курс ПМ-ПУ vitaly.velyamidov@gmail.com @vit-vel
++ (В этом семестре не участвует)Вельямидов Виталик (С++, Python), заканчивает 4 курс ПМ-ПУ vitaly.velyamidov@gmail.com @vit-vel
 
 #### Новые участники
 + Дмитрий Искрич (3 курс мат - мех)
