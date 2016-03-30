@@ -4,7 +4,7 @@
 + Сергей Тарасов @svtarasov
 + Юрий Артемьев
 
-### Чистые игры
+### Чистые игры(Closed)
 + **Дмитрий Иоффе**, представитель заказчика. victorovi4@gmail.com @mtr1305
 + Мальчевская Екатерина (Java, С#, Android), 4 курс матмеха, katerina.malch@gmail.com (+резюме)
 + (Может взять какие-то задачи)  Москвин Александр (Java EE, SQL, HTML/CSS), заканчивает 5 курс матмеха mav_92@mail.ru
@@ -14,11 +14,10 @@
 
 ### STEM
 + Соколова Полина (C, F#) 2 курс sokolova.polina@mail.ru
-+ Алексеев Алексей  (Pascal, C, F#, PHP, HTML, CSS, MySQL.), 2 курс мат-мех alexey_alexeev@bk.ru @Lexalexeev
++ Елена Картышева (Pascal,VBA) 1 курс мат-мех leenchik22@yandex.ru @karl-crl
 + Кузьмина Елизавета (C, F#) 2 курс мат-мех kuzminaeliz@gmail.com
-+ (В этом семестре не участвует)Крошенинников Артем, заканчивает 4 курс ПМ-ПУ feeblehamster@gmail.com
-+ Марьина Анна, (С++, C, F#) 2 кСПбГУ, anyutamaryina@yandex.ru @anna-marina
-+ (В этом семестре не участвует)Вельямидов Виталик (С++, Python), заканчивает 4 курс ПМ-ПУ vitaly.velyamidov@gmail.com @vit-vel
++ Дмитрий ИСкрич 3 курс мат-мех @iskrich
+@vit-vel
 
 #### Новые участники
 + Дмитрий Искрич (3 курс мат - мех)
